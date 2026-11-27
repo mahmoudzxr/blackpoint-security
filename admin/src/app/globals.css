@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #ffffff;
+  --color-on-surface: #172033;
+  --color-on-surface-variant: #64748b;
+  --color-primary: #0284c7;
+  --color-primary-hover: #0369a1;
+  --color-on-primary: #ffffff;
+  --color-secondary: #f5f7fa;
+  --color-secondary-hover: #e2e8f0;
+  --color-outline-variant: #e2e8f0;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container-high: #f1f5f9;
+  --font-headline: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-secondary);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+    color: #0f172a;
+  }
+}
+
+.glass-effect,
+.glassmorphic {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.22);
+}
+
+/* Ensure high-contrast semantic badge text in Light Mode */
+.text-green-400 {
+  color: #15803d !important;
+}
+.text-yellow-400 {
+  color: #b45309 !important;
+}
+.text-red-400 {
+  color: #dc2626 !important;
+}
+.text-blue-400 {
+  color: #0284c7 !important;
+}
